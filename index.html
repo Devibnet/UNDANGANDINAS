@@ -337,13 +337,13 @@
       form.addEventListener('submit', function(e) {
         e.preventDefault();
         
-        const asalPegeant = document.getElementById('asalPegeant').value;
+        const asalInstansi = document.getElementById('asalPegeant').value;
         const kehadiran = document.querySelector('input[name="kehadiran"]:checked').value;
         const alasan = alasanTextarea.value;
 
         // Format pesan WhatsApp
         let message = `*Konfirmasi Kehadiran - Duta GenRe Buleleng 2026*\n\n`;
-        message += `Asal Pegeant: ${asalPegeant}\n`;
+        message += `Asal Instansi: ${asalInstansi}\n`;
         message += `Konfirmasi: ${kehadiran}\n`;
         
         if (kehadiran === 'Tidak Hadir' && alasan) {
